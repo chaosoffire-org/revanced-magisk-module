@@ -1,3 +1,4 @@
+GooglePhotos: 7.92.0.977185651  
 Music-Morphe: 9.35.54  
 YouTube-Morphe: 21.35.448  
 
@@ -6,10 +7,10 @@ Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and
 
 [revanced-magisk-module](https://github.com/j-hc/revanced-magisk-module)
   
-Patches: MorpheApp/patches-2.6.0.mpp  
-[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0)
+Patches: MorpheApp/patches-2.7.0.mpp  
+[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0)
 
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar    
+Patches: RookieEnough/patches-1.6.7.mpp  
+[Changelog](https://github.com/RookieEnough/De-Vanced/releases/tag/v1.6.7)
 
-Skipped:  
-Patches: RookieEnough/patches-1.6.6.mpp      
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar    
